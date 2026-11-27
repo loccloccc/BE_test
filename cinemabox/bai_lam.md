@@ -1,8 +1,8 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
+Họ tên:Dương Đức Lộc
 Mã sinh viên:
-Lớp:
+Lớp: 4
 
 ## Pha 1 (không dùng AI)
 
